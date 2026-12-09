@@ -1,7 +1,7 @@
 {
-  "mainUrl": "http://berkah.pteroqhost.web.id:5261",
-  "controlUrl": "http://berkah.pteroqhost.web.id:5261",
-  "buildUrl": "http://berkah.pteroqhost.web.id:5261",
-  "wsUrl": "wss://ws-dark.darkverse.my.id",
-  "chatUrl": "http://berkah.pteroqhost.web.id:5261"
+  "mainUrl": "http://console.miuntech.my.id:5256",
+  "controlUrl": "http://console.miuntech.my.id:5256",
+  "buildUrl": "http://console.miuntech.my.id:5256",
+  "wsUrl": "wss://ws-console.miuntech.my.id:5256",
+  "chatUrl": "http://console.miuntech.my.id:5256"
 }
