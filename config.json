@@ -1,7 +1,7 @@
 {
-  "mainUrl": "http://berkah.pteroqhost.web.id:5467",
-  "controlUrl": "http://berkah.pteroqhost.web.id:5467",
-  "buildUrl": "http://berkah.pteroqhost.web.id:5467",
-  "wsUrl": "wss://ws-berkah.pteroqhost.web.id:5467",
-  "chatUrl": "http://berkah.pteroqhost.web.id:5467"
+  "mainUrl": "http://pteroqhost.com:5467",
+  "controlUrl": "http://pteroqhost.com:5467",
+  "buildUrl": "http://pteroqhost.com:5467",
+  "wsUrl": "wss://ws-pteroqhost.com:5467",
+  "chatUrl": "http://pteroqhost.com:5467"
 }
