@@ -1,7 +1,7 @@
 {
-  "mainUrl": "http://pteroqhost.com:5467",
-  "controlUrl": "http://pteroqhost.com:5467",
-  "buildUrl": "http://pteroqhost.com:5467",
-  "wsUrl": "wss://ws-pteroqhost.com:5467",
-  "chatUrl": "http://pteroqhost.com:5467"
+  "mainUrl": "http://console.miuntech.my.id:5256",
+  "controlUrl": "http://console.miuntech.my.id:5256",
+  "buildUrl": "http://console.miuntech.my.id:5256",
+  "wsUrl": "wss://ws-console.miuntech.my.id:5256",
+  "chatUrl": "http://console.miuntech.my.id:5256"
 }
